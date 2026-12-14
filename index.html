@@ -1,82 +1,184 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday Nili</title>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&family=Aref+Ruqaa&display=swap" rel="stylesheet">
+
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;background:#fffafa;color:#806d70;
- font-family:'Playfair Display',serif;text-align:center;
+ margin:0;background:#17151a;color:#fff;
+ font-family:'Playfair Display',serif;
+ overflow-x:hidden;transition:background 2s;
 }
-main{padding:35px 18px;max-width:520px;margin:auto}
+.scene{
+ min-height:100vh;text-align:center;padding:35px 18px 190px;
+ background:linear-gradient(160deg,#28212a,#44313d,#211d25);
+ filter:brightness(.25);
+ transition:filter 2s;
+}
+body.awake{background:#fff9fb;color:#9c7885}
+body.awake .scene{
+ filter:brightness(1);
+ background:linear-gradient(160deg,#fffafd,#f9eaf0,#fff);
+}
 h1{
- font-family:'Great Vibes',cursive;font-size:76px;
- font-weight:400;color:#d99eae;margin:30px 0 8px;
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(65px,17vw,100px);
+ font-weight:400;color:#e5b7c6;
+ margin:25px 0 5px;
 }
-.small{font-family:Arial;font-size:12px;color:#b99da4}
-.cake{font-size:75px;margin:20px}
-h2{font-weight:400;color:#c58e9e;font-size:23px}
-p{font-size:13px;line-height:2}
+.subtitle{font-size:12px;letter-spacing:5px}
+h2{font-weight:400;color:#c68fa2;font-size:23px}
+p{font-size:13px;line-height:2.2}
+.persian{
+ font-family:'Aref Ruqaa',serif;
+ font-size:13px;color:#b58e9c;
+}
+.cake-area{margin:45px auto 25px;height:190px;position:relative;width:230px}
+.cake{
+ position:absolute;bottom:15px;left:35px;width:160px;height:85px;
+ border-radius:15px 15px 23px 23px;
+ background:linear-gradient(#fff,#f9dce6);
+ box-shadow:0 12px 20px #b98d9c55;
+ border-bottom:8px solid #e9b7c8;
+}
+.cake:before{
+ content:"";position:absolute;top:-30px;left:15px;
+ width:130px;height:38px;border-radius:50% 50% 12px 12px;
+ background:linear-gradient(#fff,#f4d5e0);
+ border-bottom:5px solid #e8b6c7;
+}
+.cake:after{
+ content:"";position:absolute;top:8px;left:0;width:100%;height:12px;
+ border-radius:50%;background:#e9b8c8;
+}
+.plate{
+ position:absolute;bottom:5px;left:15px;width:200px;height:15px;
+ border-radius:50%;background:#e8d2d9;
+}
+.flower{position:absolute;font-size:21px;z-index:2}
+.f1{top:43px;left:80px}.f2{top:73px;left:130px}
+.f3{top:75px;left:55px}.f4{top:105px;left:100px}
+.candle{
+ position:absolute;bottom:110px;left:111px;width:8px;height:27px;
+ background:repeating-linear-gradient(45deg,#e5aabd 0 4px,#fff 4px 8px);
+ border-radius:4px;
+}
+.flame{
+ position:absolute;bottom:137px;left:109px;color:#f5c8a0;font-size:18px;
+}
 button{
- border:1px solid #e8cbd3;background:#fff;
- color:#bd8998;padding:12px 25px;border-radius:25px;
- font-size:13px;margin:12px;cursor:pointer
+ background:#fff;border:1px solid #e8c8d3;color:#bd8c9d;
+ border-radius:30px;padding:13px 27px;font-size:13px;
+ cursor:pointer;margin:15px;
 }
-#surprise{display:none;margin-top:18px}
+#surprise{display:none}
+.globe-wrap{
+ position:fixed;bottom:35px;left:0;width:100%;
+ display:flex;flex-direction:column;align-items:center;z-index:10;
+}
 .globe{
- width:145px;height:145px;border-radius:50%;
- margin:30px auto;background:radial-gradient(circle at 35% 30%,#fff 0%,#fcecf1 50%,#e8c6d1 100%);
- box-shadow:0 0 30px #f5dce5,inset -8px -8px 20px #e6c1ce;
+ width:100px;height:100px;border-radius:50%;
+ border:1px solid #e9d4df;
+ background:radial-gradient(circle at 35% 30%,#fff,#e9dce9 35%,#a995b0 100%);
+ box-shadow:0 0 25px #e8d8ef, inset -8px -8px 20px #82758b;
  display:flex;align-items:center;justify-content:center;
- font-size:55px;cursor:pointer;transition:.4s
+ font-size:30px;cursor:pointer;transition:1s;
 }
-.globe:active{transform:scale(.94)}
-footer{font-size:12px;color:#c6a6af;margin-top:35px}
-.balloon{position:fixed;font-size:25px;animation:up 7s infinite;opacity:.5}
-@keyframes up{0%{transform:translateY(100vh)}100%{transform:translateY(-120vh)}}
+body.awake .globe{
+ background:radial-gradient(circle at 35% 30%,#fff,#fff8fb 60%,#f1dce6);
+ box-shadow:0 0 45px #fff,0 0 90px #f2d5e1;
+}
+.hint{font-size:10px;letter-spacing:3px;color:#e7d5df;margin-top:12px}
+body.awake .hint{color:#bd98a5}
+.balloon{
+ position:fixed;bottom:-100px;font-size:34px;
+ opacity:0;z-index:5;pointer-events:none;
+}
+body.awake .balloon{animation:rise 8s linear infinite;opacity:.9}
+@keyframes rise{
+ 0%{transform:translateY(0) rotate(0);opacity:0}
+ 15%{opacity:1}
+ 100%{transform:translateY(-120vh) rotate(20deg);opacity:0}
+}
+.confetti{
+ position:fixed;top:-20px;font-size:18px;opacity:0;z-index:6;
+ pointer-events:none;
+}
+body.awake .confetti{animation:fall 5s linear infinite;opacity:1}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(500deg)}
+}
+footer{font-size:11px;margin-top:50px;color:#c7a4b0}
 </style>
 </head>
+
 <body>
-<div class="balloon" style="left:8%;animation-delay:1s">♡</div>
-<div class="balloon" style="left:85%;animation-delay:3s">🎀</div>
-<div class="balloon" style="left:45%;animation-delay:5s">♡</div>
+<div class="scene">
+ <div class="subtitle">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
+ <h1>Happy Birthday</h1>
+ <div class="subtitle">✧ N I L I ✧</div>
 
-<main>
-<div class="small">A LITTLE CELEBRATION FOR SOMEONE SPECIAL</div>
+ <div class="cake-area">
+  <div class="flame">✦</div>
+  <div class="candle"></div>
+  <div class="cake"></div>
+  <div class="plate"></div>
+  <div class="flower f1">🌸</div>
+  <div class="flower f2">🌼</div>
+  <div class="flower f3">🌷</div>
+  <div class="flower f4">🌸</div>
+ </div>
 
-<h1>Happy Birthday</h1>
-<div class="small">✧  N I L I  ✧</div>
+ <h2>A Day Just For You</h2>
+ <p>
+  May your life be filled with love,<br>
+  beautiful memories and endless happiness.
+ </p>
+ <p class="persian">امروز روز توئه، بدرخش نیلی 🤍</p>
 
-<div class="cake">🎂</div>
+ <button onclick="document.getElementById('surprise').style.display='block'">
+  Open Your Surprise ♡
+ </button>
 
-<h2>For Your Special Day</h2>
-<p>
-May your days be filled with beautiful moments,<br>
-endless laughter and lovely memories.
-</p>
-<p>امیدوارم همیشه دلت شاد باشه ♡</p>
+ <div id="surprise">
+  <h2>My Little Wish</h2>
+  <p>
+   May every little dream come true.<br>
+   You deserve all the beautiful things.
+  </p>
+  <p class="persian">تولدت مبارک نیلی جان ♡</p>
+ </div>
 
-<button onclick="document.getElementById('surprise').style.display='block'">
-Open Your Surprise ♡
-</button>
-
-<div id="surprise">
-<h2>A Wish For You</h2>
-<p>
-You deserve all the happiness in the world.<br>
-Keep shining, beautiful soul!
-</p>
-<p>تولدت مبارک نیلی عزیزم 🤍</p>
+ <footer>WITH LOVE ♡</footer>
 </div>
 
-<div class="globe" onclick="this.style.background='white';this.style.boxShadow='0 0 40px white';this.innerHTML='🤍'">
-❄️
+<div class="balloon" style="left:8%;animation-delay:0s">🎈</div>
+<div class="balloon" style="left:25%;animation-delay:2s">🎀</div>
+<div class="balloon" style="left:48%;animation-delay:1s">🎈</div>
+<div class="balloon" style="left:70%;animation-delay:3s">🎈</div>
+<div class="balloon" style="left:88%;animation-delay:4s">🎀</div>
+
+<div class="confetti" style="left:10%;animation-delay:1s">✦</div>
+<div class="confetti" style="left:30%;animation-delay:2s">♡</div>
+<div class="confetti" style="left:55%;animation-delay:0s">✧</div>
+<div class="confetti" style="left:80%;animation-delay:3s">♡</div>
+
+<div class="globe-wrap">
+ <div class="globe" onclick="startParty()">✧</div>
+ <div class="hint">TAP THE GLOBE</div>
 </div>
-<div class="small">TAP THE LITTLE GLOBE</div>
-<footer>Made with love ♡</footer>
-</main>
+
+<script>
+function startParty(){
+ document.body.classList.add('awake');
+ document.querySelector('.globe').innerHTML='🤍';
+ document.querySelector('.hint').innerHTML='LET THE MAGIC BEGIN';
+}
+</script>
 </body>
 </html>
