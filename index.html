@@ -1,1 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nili</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#fffafa;color:#806d70;
+ font-family:'Playfair Display',serif;text-align:center;
+}
+main{padding:35px 18px;max-width:520px;margin:auto}
+h1{
+ font-family:'Great Vibes',cursive;font-size:76px;
+ font-weight:400;color:#d99eae;margin:30px 0 8px;
+}
+.small{font-family:Arial;font-size:12px;color:#b99da4}
+.cake{font-size:75px;margin:20px}
+h2{font-weight:400;color:#c58e9e;font-size:23px}
+p{font-size:13px;line-height:2}
+button{
+ border:1px solid #e8cbd3;background:#fff;
+ color:#bd8998;padding:12px 25px;border-radius:25px;
+ font-size:13px;margin:12px;cursor:pointer
+}
+#surprise{display:none;margin-top:18px}
+.globe{
+ width:145px;height:145px;border-radius:50%;
+ margin:30px auto;background:radial-gradient(circle at 35% 30%,#fff 0%,#fcecf1 50%,#e8c6d1 100%);
+ box-shadow:0 0 30px #f5dce5,inset -8px -8px 20px #e6c1ce;
+ display:flex;align-items:center;justify-content:center;
+ font-size:55px;cursor:pointer;transition:.4s
+}
+.globe:active{transform:scale(.94)}
+footer{font-size:12px;color:#c6a6af;margin-top:35px}
+.balloon{position:fixed;font-size:25px;animation:up 7s infinite;opacity:.5}
+@keyframes up{0%{transform:translateY(100vh)}100%{transform:translateY(-120vh)}}
+</style>
+</head>
+<body>
+<div class="balloon" style="left:8%;animation-delay:1s">♡</div>
+<div class="balloon" style="left:85%;animation-delay:3s">🎀</div>
+<div class="balloon" style="left:45%;animation-delay:5s">♡</div>
 
+<main>
+<div class="small">A LITTLE CELEBRATION FOR SOMEONE SPECIAL</div>
+
+<h1>Happy Birthday</h1>
+<div class="small">✧  N I L I  ✧</div>
+
+<div class="cake">🎂</div>
+
+<h2>For Your Special Day</h2>
+<p>
+May your days be filled with beautiful moments,<br>
+endless laughter and lovely memories.
+</p>
+<p>امیدوارم همیشه دلت شاد باشه ♡</p>
+
+<button onclick="document.getElementById('surprise').style.display='block'">
+Open Your Surprise ♡
+</button>
+
+<div id="surprise">
+<h2>A Wish For You</h2>
+<p>
+You deserve all the happiness in the world.<br>
+Keep shining, beautiful soul!
+</p>
+<p>تولدت مبارک نیلی عزیزم 🤍</p>
+</div>
+
+<div class="globe" onclick="this.style.background='white';this.style.boxShadow='0 0 40px white';this.innerHTML='🤍'">
+❄️
+</div>
+<div class="small">TAP THE LITTLE GLOBE</div>
+<footer>Made with love ♡</footer>
+</main>
+</body>
+</html>
