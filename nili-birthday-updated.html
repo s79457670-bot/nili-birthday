@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nili ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#e8b8c8;--rose:#c987a0;--ink:#66535c;--line:#f0dfe6}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#fff 0%,#fff9fb 55%,#fff 100%);color:var(--ink);font-family:'Aref Ruqaa',serif;overflow-x:hidden;transition:background .8s}
+body.glow{background:radial-gradient(circle at 50% 82%,#fff 0,#fff 35%,#fff8fb 72%,#fff 100%)}
+.wrap{max-width:760px;margin:auto;padding:24px 20px 46px;position:relative;z-index:1}
+.top{display:flex;justify-content:center;align-items:center;gap:9px;color:#9b7b88;font:italic 18px 'Playfair Display',serif;letter-spacing:2px;margin:8px 0 28px}
+.moon{font-size:20px;color:#d9a8ba}
+.hero{text-align:center;padding:25px 12px 8px}
+.eyebrow{font:12px 'Playfair Display',serif;letter-spacing:3px;color:#bd8fa1;margin-bottom:12px}
+h1{direction:ltr;font:italic 400 clamp(42px,10vw,70px) 'Playfair Display',serif;color:#bd8299;margin:0;line-height:1.15}
+.name{font:400 30px 'Aref Ruqaa',serif;color:#9d7183;margin:12px 0 5px}
+.sub{font:24px 'Aref Ruqaa',serif;color:#a18b94;margin:0}
+.cake-card{width:min(100%,440px);margin:25px auto 22px;background:#fff;border:1px solid #f5e7ec;border-radius:28px;padding:18px;box-shadow:0 15px 45px #d9b8c522}
+.cake-art{display:block;width:min(100%,260px);height:auto;margin:0 auto;filter:drop-shadow(0 9px 9px #e6bdca55);animation:float 3s ease-in-out infinite}
+.cake-caption{font:italic 17px 'Playfair Display',serif;color:#bd8299;margin-top:4px}
+.message{max-width:570px;margin:24px auto 0;text-align:center;line-height:2.05;font-size:23px;color:#75636b}
+.message p{margin:8px 0}
+.message strong{color:#bd8299;font-weight:700}
+.eng{direction:ltr;font:italic 21px 'Playfair Display',serif;color:#bd8299;margin:17px 0 7px}
+.btn{border:0;border-radius:999px;background:#e9c2d0;color:#684b58;padding:13px 25px;font:22px 'Aref Ruqaa',serif;margin:24px auto 0;cursor:pointer;box-shadow:0 8px 20px #e5bdcc66;transition:.25s}
+.btn:active{transform:scale(.97)}
+.surprise{display:none;background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px 20px;margin:18px auto 0;max-width:500px;line-height:2;text-align:center;box-shadow:0 10px 30px #e5c6d233;font:23px 'Aref Ruqaa',serif}
+.surprise.show{display:block;animation:pop .5s ease}
+.orb-area{margin:48px auto 5px;text-align:center}
+.orb-label{font:21px 'Aref Ruqaa',serif;color:#aa929b;margin-bottom:14px}
+.orb{width:82px;height:82px;border:1px solid #f0d6e0;border-radius:50%;margin:auto;cursor:pointer;background:radial-gradient(circle at 32% 28%,#fff 0 10%,#f8dce7 35%,#e8b9cb 72%,#fff 100%);box-shadow:0 0 0 8px #fbeef3,0 0 30px #e8b9cb88;transition:.5s;position:relative;display:block}
+.orb:after{content:"";position:absolute;width:22px;height:22px;border-radius:50%;background:#fff;top:15px;left:18px;filter:blur(2px);opacity:.9}
+.orb.lit{background:radial-gradient(circle,#fff 0 45%,#fff9fc 65%,#f7e3eb 100%);box-shadow:0 0 0 9px #fff,0 0 55px 24px #f3d6e2}
+.orb-hint{font:italic 13px 'Playfair Display',serif;color:#b69da7;margin-top:14px}
+.footer{text-align:center;font:italic 13px 'Playfair Display',serif;color:#c1a5b0;margin-top:35px;letter-spacing:1px}
+.floaty{position:fixed;top:-50px;z-index:0;pointer-events:none;animation:fall linear forwards;opacity:.75}
+.balloon{position:fixed;bottom:-100px;z-index:0;pointer-events:none;animation:rise linear forwards;opacity:.65}
+@keyframes fall{to{transform:translateY(110vh) rotate(240deg);opacity:.15}}
+@keyframes rise{to{transform:translateY(-120vh);opacity:0}}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+@media(max-width:480px){.wrap{padding:18px 16px 35px}.message{font-size:21px}.cake-card{padding:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span class="moon">☾</span> de lune <span class="moon">✧</span></div>
+  <header class="hero">
+    <div class="eyebrow">A LITTLE DAY FULL OF MAGIC</div>
+    <h1>Happy Birthday</h1>
+    <div class="name">برای نیلیِ عزیز ♡</div>
+    <p class="sub">امروز، روزِ قشنگِ توئه...</p>
+  </header>
+
+  <section class="cake-card" aria-label="کیک تولد">
+    <svg class="cake-art" viewBox="0 0 320 230" role="img" aria-label="کیک تولد صورتی و سفید با گل و شمع">
+      <ellipse cx="160" cy="202" rx="126" ry="15" fill="#f8e8ee"/>
+      <path d="M48 153 Q160 137 272 153 L260 188 Q160 207 60 188Z" fill="#eab9cb"/>
+      <path d="M48 153 Q160 171 272 153 L272 165 Q160 184 48 165Z" fill="#fff8fb"/>
+      <path d="M68 111 Q160 96 252 111 L244 155 Q160 170 76 155Z" fill="#fff0f5"/>
+      <path d="M68 111 Q160 127 252 111 L252 122 Q160 139 68 122Z" fill="#fff"/>
+      <path d="M68 111 Q85 120 101 113 Q117 106 133 116 Q149 126 165 114 Q181 102 197 114 Q213 126 229 114 Q241 108 252 111" fill="none" stroke="#e7b2c5" stroke-width="5" stroke-linecap="round"/>
+      <path d="M91 80 Q160 68 229 80 L224 113 Q160 127 96 113Z" fill="#f5d5e0"/>
+      <path d="M91 80 Q160 93 229 80 L229 89 Q160 104 91 89Z" fill="#fffafd"/>
+      <path d="M91 80 Q106 88 120 81 Q135 74 149 83 Q164 92 179 82 Q194 72 209 82 Q219 87 229 80" fill="none" stroke="#e4adc1" stroke-width="4" stroke-linecap="round"/>
+      <rect x="155" y="39" width="10" height="34" rx="4" fill="#d9a4b8"/>
+      <path d="M160 23 C145 39 153 45 160 47 C169 43 174 35 160 23Z" fill="#f4c76e"/>
+      <path d="M160 30 C155 38 159 41 161 42 C165 38 165 34 160 30Z" fill="#fff4c8"/>
+      <g fill="#fff" stroke="#e6b5c7" stroke-width="2">
+        <circle cx="115" cy="96" r="7"/><circle cx="205" cy="96" r="7"/>
+        <circle cx="82" cy="155" r="7"/><circle cx="238" cy="155" r="7"/>
+      </g>
+      <g fill="#d99bb2">
+        <path d="M160 142c-8-10-20 0-10 8l10 8 10-8c10-8-2-18-10-8Z"/>
+        <path d="M119 69c-6-8-15 0-8 6l8 6 8-6c7-6-2-14-8-6Z"/>
+        <path d="M201 69c-6-8-15 0-8 6l8 6 8-6c7-6-2-14-8-6Z"/>
+      </g>
+      <g fill="#f1cfda"><circle cx="102" cy="137" r="3"/><circle cx="218" cy="137" r="3"/><circle cx="137" cy="178" r="3"/><circle cx="183" cy="178" r="3"/></g>
+      <path d="M41 193 Q160 213 279 193" fill="none" stroke="#e8cbd5" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <div class="cake-caption">made with love, just for you</div>
+  </section>
+
+  <section class="message">
+    <div class="eng">Dear Nili,</div>
+    <p>تولدت مبارک نیلی جان! 🤍</p>
+    <p>امیدوارم سال جدید زندگیت پر از اتفاق‌های قشنگ، خنده‌های از ته دل و آرزوهایی باشه که یکی‌یکی به حقیقت تبدیل می‌شن.</p>
+    <p>همیشه بدرخشی و دلت به قشنگی همین روز، روشن و آروم بمونه.</p>
+    <div class="eng">Wishing you the sweetest year ever ♡</div>
+    <button class="btn" id="surpriseBtn">یه سورپرایز کوچولو باز کن ♡</button>
+    <div class="surprise" id="surprise">
+      <div class="eng">You are so special, Nili ✧</div>
+      امیدوارم هر روزت به شیرینی کیک تولدت و به زیبایی رویا‌هات باشه. دوست‌داشتنی بمونی! 🎀
+    </div>
+  </section>
+
+  <section class="orb-area">
+    <div class="orb-label">برای روشن شدن دنیای کوچولوت، گوی رو لمس کن</div>
+    <button class="orb" id="orb" aria-label="روشن کردن گوی"></button>
+    <div class="orb-hint">touch the little moon ✧</div>
+  </section>
+  <footer class="footer">with love · de lune</footer>
+</div>
+<script>
+function confetti(count=34){
+ const symbols=['✧','♡','✦','·','❀'];
+ for(let i=0;i<count;i++){
+  const el=document.createElement('span');el.className='floaty';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';el.style.color=['#e6b5c7','#d9c2cd','#c99caf','#ead8df'][Math.floor(Math.random()*4)];
+  el.style.fontSize=(12+Math.random()*15)+'px';el.style.animationDuration=(4+Math.random()*5)+'s';
+  document.body.appendChild(el);setTimeout(()=>el.remove(),9500);
+ }
+}
+function balloons(){
+ for(let i=0;i<7;i++){
+  const el=document.createElement('span');el.className='balloon';el.textContent='🎈';
+  el.style.left=(5+Math.random()*90)+'vw';el.style.fontSize=(20+Math.random()*16)+'px';
+  el.style.animationDuration=(9+Math.random()*8)+'s';document.body.appendChild(el);
+  setTimeout(()=>el.remove(),18000);
+ }
+}
+window.addEventListener('load',()=>{confetti(38);balloons();});
+document.getElementById('surpriseBtn').addEventListener('click',()=>{
+ document.getElementById('surprise').classList.toggle('show');confetti(55);
+});
+document.getElementById('orb').addEventListener('click',function(){
+ this.classList.toggle('lit');document.body.classList.toggle('glow');confetti(24);
+});
+</script>
+</body>
+</html>
